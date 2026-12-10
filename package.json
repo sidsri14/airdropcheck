@@ -1,0 +1,32 @@
+{
+  "name": "airdropcheck",
+  "version": "0.1.0",
+  "description": "Validate a token distribution list: invalid base58 addresses, duplicates, placeholder wallets, bad amounts, totals that do not add up",
+  "type": "module",
+  "main": "src/index.js",
+  "bin": {
+    "airdropcheck": "bin/airdropcheck.js"
+  },
+  "scripts": {
+    "test": "node --test test/*.test.js"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "files": [
+    "bin",
+    "src",
+    "README.md",
+    "LICENSE"
+  ],
+  "keywords": [
+    "solana",
+    "airdrop",
+    "token",
+    "web3",
+    "validation",
+    "csv"
+  ],
+  "license": "MIT",
+  "author": "Siddharth Srivastava"
+}
